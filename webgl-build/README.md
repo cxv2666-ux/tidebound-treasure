@@ -6,4 +6,4 @@
 
 操作：WASD 移動、滑鼠右鍵挖掘、滑鼠左鍵攻擊／射擊、Shift 閃避、R 重新開始。
 
-WebGL 輸出約 25.1 MiB。GitHub Pages 若已設為發布 `main` 分支根目錄，可從 `/webgl-build/` 開啟。
+WebGL 輸出約 25.1 MiB。公開遊玩：[潮汐尋寶：三島遠征 WebGL](https://cxv2666-ux.github.io/tidebound-treasure/webgl-build/)。

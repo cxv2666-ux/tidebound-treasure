@@ -35,4 +35,4 @@
 
 本機預覽：在 repository 根目錄執行 `python -m http.server 8000`，再開啟 `http://localhost:8000/webgl-build/`。
 
-若要公開遊玩，請在 GitHub repository 的 **Settings → Pages** 選擇 `main` 分支與根目錄作為發布來源；發布後的路徑為 `/webgl-build/`。
+公開遊玩：[潮汐尋寶：三島遠征 WebGL](https://cxv2666-ux.github.io/tidebound-treasure/webgl-build/)。
