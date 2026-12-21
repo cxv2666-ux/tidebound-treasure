@@ -27,6 +27,8 @@ namespace Tidebound.Editor
                 .ToArray();
             if (scenes.Length == 0)
                 throw new InvalidOperationException("No enabled scenes are listed in Build Settings.");
+            if (Resources.Load<Font>("Fonts/NotoSansTC") == null)
+                throw new InvalidOperationException("The bundled Traditional Chinese UI font was not found in Resources/Fonts.");
 
             PlayerSettings.productName = "潮汐尋寶：三島遠征";
             PlayerSettings.defaultWebScreenWidth = 1920;

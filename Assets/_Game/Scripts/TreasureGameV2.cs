@@ -726,7 +726,7 @@ void OnGUI()
 {
     if (label == null)
     {
-        Font cjkFont = Font.CreateDynamicFontFromOSFont("Microsoft JhengHei", 24);
+        Font cjkFont = Resources.Load<Font>("Fonts/NotoSansTC");
         label = new GUIStyle(GUI.skin.label) { fontSize = 23, normal = { textColor = Color.white } };
         title = new GUIStyle(label) { fontSize = 31, fontStyle = FontStyle.Bold };
         centered = new GUIStyle(title) { alignment = TextAnchor.MiddleCenter };
