@@ -1,0 +1,4 @@
+Product: 潮汐尋寶：三島遠征
+Unity: 6000.6.6f1
+Scenes: Assets/_Game/Scenes/Island.unity
+Build size: 25.1 MiB

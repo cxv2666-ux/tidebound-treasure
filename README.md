@@ -28,3 +28,11 @@
 - `ProjectSettings`：Unity 專案設定
 
 專案以生成式 AI 與 Unity MCP 協助開發；使用的提示詞、調整過程和反思會在專案簡報中說明。
+
+## WebGL 版本
+
+已提交 Unity WebGL 建置檔至 [`webgl-build/`](webgl-build/)，入口為 [`webgl-build/index.html`](webgl-build/index.html)。請透過 HTTP 靜態伺服器開啟，直接以 `file://` 開啟會受到瀏覽器限制。
+
+本機預覽：在 repository 根目錄執行 `python -m http.server 8000`，再開啟 `http://localhost:8000/webgl-build/`。
+
+若要公開遊玩，請在 GitHub repository 的 **Settings → Pages** 選擇 `main` 分支與根目錄作為發布來源；發布後的路徑為 `/webgl-build/`。
