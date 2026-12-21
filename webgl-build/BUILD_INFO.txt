@@ -1,4 +1,5 @@
 Product: 潮汐尋寶：三島遠征
 Unity: 6000.6.6f1
 Scenes: Assets/_Game/Scenes/Island.unity
+Display: responsive 16:9, 1920 x 1080 reference
 Build size: 25.1 MiB

@@ -2,6 +2,7 @@
 <html lang="en-us">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <title>Unity Web Player | 潮汐尋寶：三島遠征</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
@@ -115,8 +116,13 @@
 
       } else {
         // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
-        fullscreenContainer.style.width = "1920px";
-        fullscreenContainer.style.height = "1080px";
+        function fitWebPlayer() {
+          const scale = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+          fullscreenContainer.style.width = Math.floor(1920 * scale) + "px";
+          fullscreenContainer.style.height = Math.floor(1080 * scale) + "px";
+        }
+        fitWebPlayer();
+        window.addEventListener("resize", fitWebPlayer);
       }
 
 
