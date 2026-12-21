@@ -676,11 +676,11 @@ void UpdateReadout()
         int extraThreatsDefeated = Mathf.Max(0, defeated - activeThreatGoal);
         int extraThreatsLeft = Mathf.Max(0, activeThreatCount - activeThreatGoal - extraThreatsDefeated);
         objectiveText = "寶箱 " + treasuresFound + "/" + activeTreasureGoal;
-        if (bonusLeft > 0) objectiveText += "  +" + bonusLeft + " 額外";
-        else if (optionalFound > 0) objectiveText += "  已找到額外寶箱";
-        objectiveText += "    敵人 " + defeated + "/" + activeThreatGoal;
-        if (extraThreatsLeft > 0) objectiveText += "  +" + extraThreatsLeft + " 可略過";
-        else if (extraThreatsDefeated > 0) objectiveText += "  額外清除";
+        if (bonusLeft > 0) objectiveText += "（+" + bonusLeft + "額外）";
+        else if (optionalFound > 0) objectiveText += "（額外已找到）";
+        objectiveText += "　敵人 " + defeated + "/" + activeThreatGoal;
+        if (extraThreatsLeft > 0) objectiveText += "（+" + extraThreatsLeft + "可略過）";
+        else if (extraThreatsDefeated > 0) objectiveText += "（額外已清除）";
     }
     float nearest = float.PositiveInfinity;
     Vector2 nearestDirection = Vector2.zero;
@@ -727,11 +727,19 @@ void OnGUI()
     if (label == null)
     {
         Font cjkFont = Resources.Load<Font>("Fonts/NotoSansTC");
-        label = new GUIStyle(GUI.skin.label) { fontSize = 23, normal = { textColor = Color.white } };
+        label = new GUIStyle(GUI.skin.label)
+        {
+            fontSize = 22,
+            fontStyle = FontStyle.Bold,
+            alignment = TextAnchor.MiddleLeft,
+            wordWrap = false,
+            clipping = TextClipping.Clip,
+            normal = { textColor = Color.white }
+        };
         title = new GUIStyle(label) { fontSize = 31, fontStyle = FontStyle.Bold };
-        centered = new GUIStyle(title) { alignment = TextAnchor.MiddleCenter };
-        small = new GUIStyle(label) { fontSize = 17, fontStyle = FontStyle.Bold };
-        choiceButton = new GUIStyle(GUI.skin.button) { fontSize = 21, fontStyle = FontStyle.Bold, alignment = TextAnchor.MiddleCenter, wordWrap = true };
+        centered = new GUIStyle(title) { alignment = TextAnchor.MiddleCenter, wordWrap = false };
+        small = new GUIStyle(label) { fontSize = 18, fontStyle = FontStyle.Bold };
+        choiceButton = new GUIStyle(GUI.skin.button) { fontSize = 22, fontStyle = FontStyle.Bold, alignment = TextAnchor.MiddleCenter, wordWrap = true, clipping = TextClipping.Clip };
         if (cjkFont != null)
         {
             label.font = cjkFont;
@@ -744,13 +752,16 @@ void OnGUI()
         choiceButton.hover.textColor = Color.white;
     }
     Matrix4x4 old = GUI.matrix;
-    GUI.matrix = Matrix4x4.Scale(new Vector3(Screen.width / 1920f, Screen.height / 1080f, 1f));
+    float uiScale = Mathf.Min(Screen.width / 1920f, Screen.height / 1080f);
+    float uiOffsetX = (Screen.width - 1920f * uiScale) * 0.5f;
+    float uiOffsetY = (Screen.height - 1080f * uiScale) * 0.5f;
+    GUI.matrix = Matrix4x4.TRS(new Vector3(uiOffsetX, uiOffsetY, 0f), Quaternion.identity, new Vector3(uiScale, uiScale, 1f));
     Color panel = new Color(0.055f, 0.105f, 0.13f, 0.97f);
     Color card = new Color(0.12f, 0.2f, 0.22f, 1f);
     DrawBox(new Rect(24, 18, 1872, 94), panel);
     DrawBox(new Rect(24, 18, 7, 94), new Color(0.88f, 0.67f, 0.3f));
     GUI.Label(new Rect(48, 24, 560, 45), stageTitleText ?? "島嶼遠征", title);
-    GUI.Label(new Rect(50, 69, 600, 32), objectiveText ?? string.Empty, label);
+    GUI.Label(new Rect(50, 66, 620, 38), objectiveText ?? string.Empty, label);
     DrawBox(new Rect(680, 31, 250, 62), card);
     DrawBox(new Rect(680, 31, 5, 62), new Color(0.87f, 0.31f, 0.32f));
     GUI.Label(new Rect(705, 43, 215, 38), heartText ?? string.Empty, label);
