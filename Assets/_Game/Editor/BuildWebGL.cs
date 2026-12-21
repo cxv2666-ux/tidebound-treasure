@@ -28,6 +28,8 @@ namespace Tidebound.Editor
                 throw new InvalidOperationException("No enabled scenes are listed in Build Settings.");
 
             PlayerSettings.productName = "潮汐尋寶：三島遠征";
+            PlayerSettings.defaultWebScreenWidth = 1920;
+            PlayerSettings.defaultWebScreenHeight = 1080;
             PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Gzip;
             PlayerSettings.WebGL.decompressionFallback = true;
 
