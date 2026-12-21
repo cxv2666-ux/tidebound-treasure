@@ -1,0 +1,678 @@
+fileFormatVersion: 2
+guid: 275382db246e884469a518cfb7812e81
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7446576297993985511
+    second: Shipwreck Beacon_0
+  - first:
+      213: 9174391982339342502
+    second: Shipwreck Beacon_1
+  - first:
+      213: -8535781000964321521
+    second: Shipwreck Beacon_2
+  - first:
+      213: 7134144627545176205
+    second: Shipwreck Beacon_3
+  - first:
+      213: 4293954134402435480
+    second: Shipwreck Beacon_4
+  - first:
+      213: -8920689849213449411
+    second: Shipwreck Beacon_5
+  - first:
+      213: -6322296489171325250
+    second: Shipwreck Beacon_6
+  - first:
+      213: -5842025877205537786
+    second: Shipwreck Beacon_7
+  - first:
+      213: -1072411531133911832
+    second: Shipwreck Beacon_8
+  - first:
+      213: -5748018738356447615
+    second: Shipwreck Beacon_9
+  - first:
+      213: -436260082916447966
+    second: Shipwreck Beacon_10
+  - first:
+      213: -4170671672471934015
+    second: Shipwreck Beacon_11
+  - first:
+      213: -3707163123074787275
+    second: Shipwreck Beacon_12
+  - first:
+      213: -5623431195366541793
+    second: Shipwreck Beacon_13
+  - first:
+      213: 3134428315485680294
+    second: Shipwreck Beacon_14
+  - first:
+      213: 6042190005721084824
+    second: Shipwreck Beacon_15
+  - first:
+      213: -4380115896590285866
+    second: Shipwreck Beacon_16
+  - first:
+      213: -7804235543704411785
+    second: Shipwreck Beacon_17
+  - first:
+      213: 2464404233988974305
+    second: Shipwreck Beacon_18
+  - first:
+      213: 1650791062700574279
+    second: Shipwreck Beacon_19
+  - first:
+      213: 1244279988801524451
+    second: Shipwreck Beacon_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shipwreck Beacon_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1771
+        height: 875
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed56ca70bd875760800000000000000
+      internalID: 7446576297993985511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 717
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0478166ecf15f70800000000000000
+      internalID: 9174391982339342502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_2
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 636
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f4ef47760da8980800000000000000
+      internalID: -8535781000964321521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 583
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88771d8db2910360800000000000000
+      internalID: 7134144627545176205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_4
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 553
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89980eee880379b30800000000000000
+      internalID: 4293954134402435480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 433
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b033298d7533480800000000000000
+      internalID: -8920689849213449411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_6
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 420
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe6e3e07d0b248a0800000000000000
+      internalID: -6322296489171325250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_7
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 418
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c2684ca64fceea0800000000000000
+      internalID: -5842025877205537786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_8
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 434
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecfab1f4670e11f0800000000000000
+      internalID: -1072411531133911832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_9
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 378
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18699f9696fea30b0800000000000000
+      internalID: -5748018738356447615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_10
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 388
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229251814c712f9f0800000000000000
+      internalID: -436260082916447966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_11
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 362
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cba687063cce16c0800000000000000
+      internalID: -4170671672471934015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_12
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 361
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53813bce7c28d8cc0800000000000000
+      internalID: -3707163123074787275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_13
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 310
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16b35d3f1f85f1b0800000000000000
+      internalID: -5623431195366541793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_14
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 296
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2337e22f9bf7b20800000000000000
+      internalID: 3134428315485680294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_15
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 211
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893bb6c1ccb2ad350800000000000000
+      internalID: 6042190005721084824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_16
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 198
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3c1b48cc3b633c0800000000000000
+      internalID: -4380115896590285866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_17
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 182
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77165022f19c1b390800000000000000
+      internalID: -7804235543704411785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_18
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 182
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6a1e50892533220800000000000000
+      internalID: 2464404233988974305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_19
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 190
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74648aaa9b9c8e610800000000000000
+      internalID: 1650791062700574279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shipwreck Beacon_20
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 168
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e254adae02944110800000000000000
+      internalID: 1244279988801524451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shipwreck Beacon_0: 7446576297993985511
+      Shipwreck Beacon_1: 9174391982339342502
+      Shipwreck Beacon_10: -436260082916447966
+      Shipwreck Beacon_11: -4170671672471934015
+      Shipwreck Beacon_12: -3707163123074787275
+      Shipwreck Beacon_13: -5623431195366541793
+      Shipwreck Beacon_14: 3134428315485680294
+      Shipwreck Beacon_15: 6042190005721084824
+      Shipwreck Beacon_16: -4380115896590285866
+      Shipwreck Beacon_17: -7804235543704411785
+      Shipwreck Beacon_18: 2464404233988974305
+      Shipwreck Beacon_19: 1650791062700574279
+      Shipwreck Beacon_2: -8535781000964321521
+      Shipwreck Beacon_20: 1244279988801524451
+      Shipwreck Beacon_3: 7134144627545176205
+      Shipwreck Beacon_4: 4293954134402435480
+      Shipwreck Beacon_5: -8920689849213449411
+      Shipwreck Beacon_6: -6322296489171325250
+      Shipwreck Beacon_7: -5842025877205537786
+      Shipwreck Beacon_8: -1072411531133911832
+      Shipwreck Beacon_9: -5748018738356447615
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

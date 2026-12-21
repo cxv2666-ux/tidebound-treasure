@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8df2e8b91df036540bc886336d0c3f4a, type: 3}
+  m_Name: IslandSettings
+  m_EditorClassIdentifier: Assembly-CSharp::TreasureSettings
+  moveSpeed: 5
+  digCooldown: 0.65
+  digRange: 1.15
+  timeLimit: 120
+  treasureCount: 3
+  hotDistance: 2
+  warmDistance: 5
+  coldDistance: 9
+  width: 25
+  height: 15
+  playerRadius: 0.27
+  waterPrefab: {fileID: 7865169842767871267, guid: f2b0bd1f7a4b93144b5218b4111e3bf9, type: 3}
+  sandPrefab: {fileID: 5136082144139934202, guid: 9f0d21cda6b5b3846bd424d644060e20, type: 3}
+  grassPrefab: {fileID: 1368887450469920805, guid: 3ae2a47320f318a49aa3354b876919bc, type: 3}
+  rockPrefab: {fileID: 3243660568433589691, guid: 260b9419c851ccb44ba0e1c3d2359ec7, type: 3}
+  playerPrefab: {fileID: 3448699650564222282, guid: 026b94ecd27636f48954fe21c8a13b43, type: 3}
+  treasurePrefab: {fileID: 6894203603660685594, guid: 23801c1008c963d458307e12390622de, type: 3}
+  dugPrefab: {fileID: 7109535675093581480, guid: 65786f251639a8342b00be5d1031c222, type: 3}

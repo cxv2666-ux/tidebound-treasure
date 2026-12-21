@@ -1,0 +1,1 @@
+{"name": "Treasure.Editor", "references": ["Treasure.Runtime"], "includePlatforms": ["Editor"]}

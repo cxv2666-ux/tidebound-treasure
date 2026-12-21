@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: 4c5b0d20b786dca48a0b398bba862217
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6648724686590877485
+    second: Sailboat Dock_0
+  - first:
+      213: 7647264492782992029
+    second: Sailboat Dock_1
+  - first:
+      213: 5312089496468622178
+    second: Sailboat Dock_2
+  - first:
+      213: -140809398699990407
+    second: Sailboat Dock_3
+  - first:
+      213: -3653329132355461235
+    second: Sailboat Dock_4
+  - first:
+      213: -8649711869413468572
+    second: Sailboat Dock_5
+  - first:
+      213: -5393532421543572043
+    second: Sailboat Dock_6
+  - first:
+      213: 4577857674410401172
+    second: Sailboat Dock_7
+  - first:
+      213: 2168221551038535498
+    second: Sailboat Dock_8
+  - first:
+      213: 2113121414078906596
+    second: Sailboat Dock_9
+  - first:
+      213: 679911808452582839
+    second: Sailboat Dock_10
+  - first:
+      213: -8693748187805188678
+    second: Sailboat Dock_11
+  - first:
+      213: -4193308872570416721
+    second: Sailboat Dock_12
+  - first:
+      213: -7501197213624051848
+    second: Sailboat Dock_13
+  - first:
+      213: 4985583649166607348
+    second: Sailboat Dock_14
+  - first:
+      213: -574389761504029046
+    second: Sailboat Dock_15
+  - first:
+      213: 4314943512463947259
+    second: Sailboat Dock_16
+  - first:
+      213: -4817448236173110326
+    second: Sailboat Dock_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sailboat Dock_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1305
+        height: 1182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0616ebf1cfab3a0800000000000000
+      internalID: -6648724686590877485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_1
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1170
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ab9cb0a8a802a60800000000000000
+      internalID: 7647264492782992029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 947
+        width: 107
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b881c904558b940800000000000000
+      internalID: 5312089496468622178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 887
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9726371199ebb0ef0800000000000000
+      internalID: -140809398699990407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_4
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 807
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fdd52a284cc4dc0800000000000000
+      internalID: -3653329132355461235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_5
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 804
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466512602ec06f780800000000000000
+      internalID: -8649711869413468572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 695
+        width: 114
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdc759b6d25625b0800000000000000
+      internalID: -5393532421543572043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_7
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 583
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d1783ec41d78f30800000000000000
+      internalID: 4577857674410401172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_8
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 580
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a479fff4302171e10800000000000000
+      internalID: 2168221551038535498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_9
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 545
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0c175fab0535d10800000000000000
+      internalID: 2113121414078906596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_10
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 534
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdd86dff288f6900800000000000000
+      internalID: 679911808452582839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_11
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 514
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdfc2ba51a995780800000000000000
+      internalID: -8693748187805188678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_12
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 482
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa152f82ccf5ec5c0800000000000000
+      internalID: -4193308872570416721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_13
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 205
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877d9c390e466e790800000000000000
+      internalID: -7501197213624051848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_14
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 207
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f342960ae9503540800000000000000
+      internalID: 4985583649166607348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_15
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 158
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a865eee1e8b5708f0800000000000000
+      internalID: -574389761504029046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_16
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 110
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf53a465342c1eb30800000000000000
+      internalID: 4314943512463947259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sailboat Dock_17
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 89
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3d1176a5cf42db0800000000000000
+      internalID: -4817448236173110326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sailboat Dock_0: -6648724686590877485
+      Sailboat Dock_1: 7647264492782992029
+      Sailboat Dock_10: 679911808452582839
+      Sailboat Dock_11: -8693748187805188678
+      Sailboat Dock_12: -4193308872570416721
+      Sailboat Dock_13: -7501197213624051848
+      Sailboat Dock_14: 4985583649166607348
+      Sailboat Dock_15: -574389761504029046
+      Sailboat Dock_16: 4314943512463947259
+      Sailboat Dock_17: -4817448236173110326
+      Sailboat Dock_2: 5312089496468622178
+      Sailboat Dock_3: -140809398699990407
+      Sailboat Dock_4: -3653329132355461235
+      Sailboat Dock_5: -8649711869413468572
+      Sailboat Dock_6: -5393532421543572043
+      Sailboat Dock_7: 4577857674410401172
+      Sailboat Dock_8: 2168221551038535498
+      Sailboat Dock_9: 2113121414078906596
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

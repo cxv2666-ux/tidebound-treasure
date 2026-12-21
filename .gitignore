@@ -1,0 +1,26 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Local editor/account-related package state
+/ProjectSettings/Packages/com.unity.ai.assistant/Settings.json
+/ProjectSettings/Packages/com.unity.learn.iet-framework/Settings.json
+
+# IDE and generated project files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

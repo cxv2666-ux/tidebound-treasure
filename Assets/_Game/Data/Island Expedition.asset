@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5670f27825e4a9449499ea8f0ed2f4f, type: 3}
+  m_Name: Island Expedition
+  m_EditorClassIdentifier: Treasure.Runtime::TreasureCampaignSettings
+  width: 48
+  height: 30
+  treasureCount: 7
+  creatureCount: 10
+  islandCoverCounts: 0c0000001000000014000000i
+  islandPalmCounts: 080000000a0000000c000000i
+  campaignTimeLimit: 900
+  islandNames:
+  - TIDAL COVE
+  - PALM JUNGLE
+  - STORM REEF
+  islandSizes:
+  - {x: 48, y: 30}
+  - {x: 54, y: 34}
+  - {x: 60, y: 38}
+  islandTreasureCounts: 040000000500000006000000i
+  islandRequiredTreasureCounts: 030000000400000006000000i
+  islandGrassThresholds:
+  - 0.54
+  - 0.4
+  - 0.52
+  islandRockThresholds:
+  - 0.88
+  - 0.86
+  - 0.66
+  islandWaterTints:
+  - {r: 0.82, g: 0.96, b: 1, a: 1}
+  - {r: 0.62, g: 0.86, b: 0.77, a: 1}
+  - {r: 0.61, g: 0.72, b: 1, a: 1}
+  islandSandTints:
+  - {r: 1, g: 0.97, b: 0.88, a: 1}
+  - {r: 0.88, g: 0.97, b: 0.76, a: 1}
+  - {r: 0.83, g: 0.84, b: 1, a: 1}
+  islandGrassTints:
+  - {r: 0.95, g: 1, b: 0.78, a: 1}
+  - {r: 0.71, g: 1, b: 0.75, a: 1}
+  - {r: 0.61, g: 0.89, b: 1, a: 1}
+  islandRockTints:
+  - {r: 1, g: 0.91, b: 0.78, a: 1}
+  - {r: 0.77, g: 0.91, b: 0.72, a: 1}
+  - {r: 0.91, g: 0.71, b: 1, a: 1}
+  islandLandmarkPrefabs:
+  - {fileID: 4164271760453109949, guid: beeef5dfdb287ae439c7641768eb3f27, type: 3}
+  - {fileID: 8908729790286767431, guid: d24746a3a1b57934f8ab327f2e731fbd, type: 3}
+  - {fileID: 4924037356474185701, guid: 4e98abf88ddf60c4d92f2633b2910d9d, type: 3}
+  islandLandmarkCounts: 030000000600000007000000i
+  landmarkSpacing: 3.2
+  landmarkScale: 0.28
+  bossShockwaveRadius: 3.2
+  islandLandmarksUseShore: 000001y
+  harpoonAmmoPerPickup: 5
+  harpoonMaxAmmo: 10
+  harpoonDamage: 2
+  harpoonProjectileSpeed: 12
+  harpoonRange: 8
+  harpoonCooldown: 0.45
+  harpoonRecoilDistance: 0.08
+  harpoonRecoilDuration: 0.12
+  harpoonAutoAimRange: 5
+  harpoonHitRadius: 0.4
+  rewardMaxHeartIncrease: 1
+  rewardHealAmount: 2
+  rewardHarpoonDamageIncrease: 1
+  harpoonPickupPrefab: {fileID: 4047089175051103040, guid: bb147905f6801f647b9a5c24e613522f, type: 3}
+  harpoonProjectilePrefab: {fileID: 4577571944622656971, guid: 5cb1eb92ee2206e45ac639774e9d91f8, type: 3}
+  islandCreatureCounts: 050000000700000008000000i
+  islandRequiredThreatCounts: 040000000500000009000000i
+  islandAmbushCounts: 020000000300000004000000i
+  timeLimit: 300
+  startingHearts: 6
+  maximumHearts: 6
+  moveSpeed: 5
+  playerRadius: 0.27
+  digCooldown: 0.65
+  digRange: 1.15
+  digUpgrade: 0.35
+  hotDistance: 2
+  warmDistance: 5
+  coldDistance: 9
+  compassUpgrade: 2
+  attackCooldown: 0.45
+  attackRange: 1.3
+  attackDamage: 1
+  creatureHealth: 2
+  creatureSpeed: 1.35
+  aggroDistance: 5.5
+  contactRange: 0.62
+  damageCooldown: 1.1
+  creatureDropChance: 0.35
+  pickupRange: 0.7
+  itemBobSpeed: 3
+  safeSpawnRadius: 6.5
+  treasureSpacing: 5.5
+  terrainPatchScale: 0.14
+  grassRevealDistance: 4.2
+  dockTriggerRadius: 1.25
+  bossMoveSpeed: 1.15
+  bossWindup: 0.9
+  bossLungeSpeed: 7
+  bossAttackRange: 2.65
+  bossAttackCooldown: 2.6
+  bossLungeDistance: 2.5
+  bossHealth: 14
+  bossDamage: 2
+  grassPatchThreshold: 0.51
+  rockPatchThreshold: 0.81
+  palmCount: 8
+  dodgeDistance: 1.65
+  dodgeCooldown: 1.25
+  dodgeInvulnerability: 0.4
+  creatureWindup: 0.55
+  creatureLungeSpeed: 6.5
+  creatureAttackRange: 1.75
+  creatureLungeDistance: 1.8
+  creatureAttackCooldown: 2
+  palmPrefab: {fileID: 4065539623226779244, guid: 38350c5ec663d5a409818c410f336b1f, type: 3}
+  cameraSize: 7.5
+  swingDuration: 0.24
+  swingArcDegrees: 130
+  detectorNeedleSpeed: 320
+  detectorSweepDegrees: 140
+  detectorWeakThreshold: 0.3
+  detectorStrongThreshold: 0.72
+  waterPrefab: {fileID: 7865169842767871267, guid: f2b0bd1f7a4b93144b5218b4111e3bf9, type: 3}
+  sandPrefab: {fileID: 5136082144139934202, guid: 9f0d21cda6b5b3846bd424d644060e20, type: 3}
+  grassPrefab: {fileID: 1368887450469920805, guid: 3ae2a47320f318a49aa3354b876919bc, type: 3}
+  rockPrefab: {fileID: 3243660568433589691, guid: 260b9419c851ccb44ba0e1c3d2359ec7, type: 3}
+  grassCoverPrefab: {fileID: 6746234907424386819, guid: 96193f8e2029cc146973931b12896960, type: 3}
+  bossPrefab: {fileID: 3152127124482914424, guid: a5f35344f225e274b9be77da02ef69d1, type: 3}
+  dockPrefab: {fileID: 7027275914488316211, guid: 2829c5e3b62740445a8125954f0fd37c, type: 3}
+  playerPrefab: {fileID: 8282955128035263750, guid: 8b04360a58ee13d46885e059f0ddba11, type: 3}
+  chestPrefab: {fileID: 6894203603660685594, guid: 23801c1008c963d458307e12390622de, type: 3}
+  dugPrefab: {fileID: 7109535675093581480, guid: 65786f251639a8342b00be5d1031c222, type: 3}
+  creaturePrefab: {fileID: 1093384846976764648, guid: 9700b95343853b642b6e1b495376a372, type: 3}
+  itemPrefab: {fileID: 1450540040723988792, guid: 5c7b6ce421751c145844dd26c76f563e, type: 3}
